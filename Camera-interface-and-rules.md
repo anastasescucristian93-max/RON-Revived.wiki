@@ -1,0 +1,245 @@
+The everyday improvements, in three groups.
+
+### Camera and graphics
+
+Only your own screen changes, so these work in any game, with or without the mod on the other side.
+
+#### Sharper picture, better water *(in testing)*
+
+Clearer detail and richer colour on the map, livelier water with sparkles and reflections; the interface stays as it is. Compare it in game with Ctrl+F10.
+
+See [Sharper picture and better water](Sharper-picture-and-better-water), with before and after pictures.
+
+#### Smooth scrolling
+
+Diagonal scrolling is no longer 1.41 times faster than straight scrolling, and the keyboard plus the screen edge no longer add up to double speed. Acceleration and braking can be turned on.
+
+#### Smooth zoom
+
+The camera glides between zoom levels and the tilt follows gradually. The point under the cursor stays in place while you zoom (or you can zoom on the screen centre, or keep the game's behaviour). Turning the wheel several times in a row keeps the zoom flowing.
+
+#### One more zoom step *(in testing)*
+
+You can zoom out one step farther than before (the wider view the game keeps for replays) and in one step closer than the closest level. Up close, buildings are enlarged and look a little soft.
+
+#### Smooth camera jumps
+
+Jumping to an event or a hotkeyed group pans the camera instead of cutting to it.
+
+#### Steady buildings
+
+The game placed buildings on whole pixels, so they shook against the terrain while zooming or scrolling. They now sit still, and they use smooth filtering while the camera moves (no shimmering pixels), going back to sharp at rest.
+
+#### No black ground after a zoom
+
+Zooming out no longer leaves part of the map, sometimes half the screen, as black ground until you move the camera.
+
+#### Stuck camera fix
+
+The camera no longer keeps scrolling in one direction after Alt+Tab.
+
+#### Smooth fog of war
+
+Soft, round edges instead of the jagged tile grid, with a gradual fade at the edge of what your units see.
+
+#### Smooth unit turning
+
+Units, ships and their shadows are drawn at their exact facing instead of the game's 256 steps, and aircraft turn smoothly between game ticks instead of snapping from angle to angle (`smooth_facing`). Confirmed in game.
+
+#### No teeth at the closest zoom *(in testing)*
+
+Close up, the edge of vision showed small dark teeth, one per row of the ground's grid. Every row now gets the same blur and the fade is wider (`fog_blur`, `fog_edge`).
+
+#### Nuclear blasts you can read *(in testing)*
+
+The white flash is full only when the blast is near the middle of your screen and fades with distance, instead of blinding you wherever it is. While a nuke flies, everyone sees the radiation sign over its target, and the scorch and the fires stay three times as long.
+
+#### No sawtooth on the fog edge *(in testing)*
+
+The edge of vision no longer shows small dark teeth along the ground's triangles: the fade at the edge is even.
+
+#### Clean shadows when scaled
+
+With the interface scaled up, shadows could stretch into long dark streaks across the ground. They now keep their normal shape.
+
+#### Interface scaling
+
+On 1440p, 4K and high-resolution laptop screens the interface is no longer tiny. It follows the Windows display scale by default and is still drawn at full resolution. It works best in borderless window mode at your screen's native resolution. The mouse cursor keeps its original size.
+
+The Conquer the World campaign map keeps the game's own camera; its battles use the new one.
+
+### Interface helpers
+
+Things the game knows but does not show you, and shortcuts for big armies. They only change the interface, so they are safe in multiplayer.
+
+### New buttons
+
+A row of icon buttons just above the bottom interface, on the right, in this order. The Airbases and Docks buttons appear once you have built an Airbase or a Dock. With the interface theme they are round gold medallions (a tower, a plane, an anchor, a gear in laurels) that light up under the mouse. Hover any of them for help.
+
+#### Military buildings
+
+Selects every Barracks, Stable, Siege Factory and Airbase (Auto Plants and Factories in later ages), so you can train from all of them in one go.
+
+#### Army
+
+Selects every military unit, dug-in soldiers included. The game allows 128 in one selection: with a bigger army, click again for the next 128.
+
+#### Airbases
+
+Selects every Airbase. Build aircraft from all of them, or use the air commands at the bottom of the command panel to send every plane at once.
+
+#### Docks
+
+Selects every Dock (Anchorage and Shipyard in later ages) to build ships from all of them.
+
+#### AI assistant
+
+Opens the assistant panel. See [AI assistant](AI-assistant).
+
+### On the map and in the panels
+
+#### Resource panel easier to read
+
+The panel in the top left (resources, commerce limit, farms and camps) is 25% larger, and the income rates are green instead of grey. The population and city counters moved onto the panel's first row, next to the commerce limit.
+
+#### Hover highlight *(in testing)*
+
+The unit or building under the mouse gets the same mark as a selected one (the circle under a unit, the rectangle around a building): white for yours, yellow for allies, red for everyone else.
+
+#### Production bar *(in testing)*
+
+Hover over one of your buildings (or select it) while it trains a unit or researches, and a thin cyan bar under its health bar shows how far the job is.
+
+#### Rally line *(in testing)*
+
+A selected building of yours shows a dotted line on the ground, in your colour, from the building to its rally flag.
+
+#### What you are short of *(in testing)*
+
+The game writes a price you cannot pay in red in the tooltip. Now it also says how much is missing, for example `120 (-45)`.
+
+#### Play button after loading *(in testing)*
+
+In single player, when the game has loaded, the loading bar turns into a glowing PLAY button, and the game starts only when you click it (or press Enter or Space). Read the loading screen (players, unique units, rules) for as long as you like.
+
+#### Build grid
+
+While you place a building, the tiles of your territory around the cursor turn green where it fits and red where it is blocked by trees, resources, buildings, water or cliffs. It follows each building's own rules (a Dock needs water) and fades out towards the edge.
+
+#### Range circles
+
+Select a Tower, Fort, City or any other building that shoots, and its attack range is drawn on the map as a semi-transparent circle in your colour.
+
+#### Hotkeys on the buttons
+
+Every command button with a keyboard shortcut shows its key in the corner, as in Company of Heroes 3. No more hovering to find out. If you change your keys in the options, the letters follow.
+
+#### Clearer buttons
+
+Locked options (wrong age, missing research) show a small gold padlock. Options you cannot afford right now are drawn darker but stay clickable, so you can queue ahead.
+
+#### Mixed building selection
+
+Select different military buildings together and train from one panel: infantry on the first row, cavalry and tanks on the second, artillery on the third, aircraft on the fourth. A click queues the unit in every selected building that can train it. The original game showed nothing.
+
+#### Hit points as numbers
+
+Current and maximum hit points under the health bar of the selected unit or building, for example `1250/1500`.
+
+#### A health bar per soldier *(in testing)*
+
+A selected or hovered squad shows a small health bar over each soldier, with that soldier's own hit points, so you see who is about to fall. The game showed one bar over the captain only (`squad_health_bars`).
+
+#### Craft points bar *(in testing)*
+
+Generals, Spies, patriots and every other unit with craft points show a blue bar right under their health bar, so you see at a glance when an ability is ready (`mana_bar`).
+
+#### Area strike from the Airbase *(in testing)*
+
+With only Airbases selected, hold the right mouse button and drag: a red circle opens on the ground and the enemy targets in it get a red ring. Let go and each ready aircraft flies at one target, nearest to the centre first. Bombers take the buildings first, fighters the units. An empty circle sends every aircraft to patrol it; a plain right-click works as before (`airbase_area_strike`).
+
+#### Kill counter
+
+A skull stat shows how many enemy units and buildings the selected unit or building has destroyed; the kill goes to whoever lands the final blow. Airbases and Carriers show the total of their aircraft.
+
+It counts from the moment you start the game, so a loaded save starts at zero.
+
+#### Auto-trade
+
+Merchants that stand idle for a few seconds go and trade on their own, on the route the game itself would pick, as if you had right-clicked it.
+
+#### Leader names
+
+Computer players are named after a leader of their nation (Julius Caesar, Queen Chabi, Napoleon, ...) instead of "Computer". In single player you see every computer's leader and nation from the start, on the loading screen and in the score list.
+
+### Game rules
+
+These change the game itself. In multiplayer every player needs the mod, with the same settings.
+
+#### No Armageddon defeat
+
+When the Armageddon clock reaches zero, the game no longer ends with everyone defeated. The game goes on, and from then on nobody can build or launch nuclear weapons.
+
+#### No Nukes option *(in testing)*
+
+A new check box in the game setup, next to No Unique Units: ticked, nobody can build Nuclear Missiles, ICBMs or Interceptors in that game, computer players included. Cruise Missiles stay. In multiplayer only the host can tick it.
+
+#### Stronger attrition *(in testing)*
+
+Units in enemy territory without supply lose hit points 1.5 times as often, so armies deep in enemy land wear down faster and Supply Wagons, and raids on them, matter more. Supply Wagons, the supply technologies and nation bonuses reduce it as before.
+
+#### Fishing boats find a new fish
+
+A fishing boat left without a fish (two boats picked the same one, or ships block its way) looks for another free fish after a few seconds, instead of sitting idle for about a minute with the idle alarm ringing.
+
+#### No more decoys *(in testing)*
+
+Generals no longer have the Create Decoys ability, for anyone, computer players included. Decoys a scenario places do not count as kills.
+
+#### Veteran ranks *(in testing)*
+
+Units, Spies, Generals and the buildings that shoot gain experience and rise through 10 ranks, each stronger than the last. It has [its own section](Veteran-ranks).
+
+#### The Senator bribes on right-click *(in testing)*
+
+The Senator (patriot) can Bribe like the Spy, but the game gave it only the button. Now, as with the Spy, the cursor over an enemy unit it can bribe is the bribe cursor and a right-click bribes it.
+
+#### Cooperative AI with any number of teams *(in testing)*
+
+With Cooperative AI on, "Teams of 2" (3, 4) no longer needs exactly 4 (6, 8) players. It asks what it asks without Cooperative AI: at least 3 (5, 7) players and no team bigger than 2 (3, 4).
+
+#### City districts *(in testing)*
+
+Housing, Commerce and Industrial districts built next to your cities in the end game, as many as you can pay for. They have [their own section](City-districts).
+
+#### The General's Heal *(in testing)*
+
+Generals get a fifth ability in place of Create Decoys: for 5 seconds your units in the General's circle get back 25% of their hit points, for a full bar of craft points (key E). The healed units glow: green rings on the ground, a green halo and green crosses rising over their heads.
+
+#### Missile defence and radiation *(in testing)*
+
+Missile Silos train Interceptors, up to 2 each, and fire one by themselves at an enemy nuke within 40 tiles; a nuke shot down does no damage and does not count for Armageddon. A blast that goes off leaves a minute of radiation under a green haze. An air-raid siren sounds when an enemy launches. A selected silo shows its 40-tile interception ring.
+
+#### Generals and Supply Wagons in proportion *(in testing)*
+
+Computer players (and the assistant playing for you) no longer make a crowd of Generals and Supply Wagons and no soldiers: one General per 20 army units, at most 3, and one Supply Wagon per 15, at most 4.
+
+#### Aircraft take off together *(in testing)*
+
+An Airbase used to launch one aircraft about every second, so strikes arrived one plane at a time and the anti-aircraft guns picked them off. Now they take off almost together (`air_launch_frames`).
+
+#### The dead stay longer *(in testing)*
+
+Fallen soldiers, wrecks and the marks under them stay on the ground twice as long before they fade; tank wrecks block the ground for that long too (`corpse_time_percent`).
+
+#### Survival mode *(in testing)*
+
+Hold out for 30 minutes against waves from the fog. It has [its own section](Survival-mode).
+
+#### Airdrop
+
+A Chinook flies two squads of Paratroopers (6 soldiers) from your Airbase to any spot on the map. It has [its own section](Airdrop).
+
+#### Field Fortification
+
+Ranged infantry build their own cover and dig into it. It has [its own section](Field-Fortification).
