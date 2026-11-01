@@ -1,7 +1,15 @@
 Everything added or changed, newest first. Entries marked *(in testing)* are built but not yet confirmed in a real game.
 
+### 1 Nov 2026 · Day 11
+
+- **New:** **[French buildings, part two:](Nation-buildings)** a half-timbered town hall with a bell tower, a stone and half-timber college, a timber keep, an eight-sided watchtower, a new Library and the Siege Factory, all in ages 1-3. *(in testing)*
+- **New:** **[Russian buildings, ages 1-3:](Nation-buildings)** a wooden terem for the Senate, a carved log University with an onion cupola, a log Stable and a new Small City. *(in testing)*
+- **Change:** **One tone for the Russians:** every Russian building of ages 1-3, the game's own workshops and camps included, now has the same warm brown, without ground shadows; the church is about 40 % bigger and the cities sit better on their ground. *(in testing)*
+- **New:** **Bigger building art:** a nation's buildings can now be drawn bigger than the game's own picture allows and still stand in their place. *(in testing)*
+
 ### 31 Oct 2026 · Day 10
 
+- **New:** **[French buildings:](Nation-buildings)** the French get their own ages 1-3: a Romanesque village church, half-timbered towns without churches, a big market hall, a lighter Library and Barracks; no more hard shadows under them. *(in testing)*
 - **New:** **No Nukes option:** a new check box in the game setup; ticked, nobody can build Nuclear Missiles, ICBMs or Interceptors in that game. Cruise Missiles stay. *(in testing)*
 
 ### 29 Oct 2026 · Day 8
