@@ -8,8 +8,8 @@ Units that fight earn experience and rise through 10 ranks. A veteran is worth k
 
 ### Where you see it
 
-- Beside the health bar of a selected unit, or one under the mouse (yours or the enemy's): the rank's insignia, larger when you zoom in (`insignia_size`). *(in testing)*
-- On the selected unit's portrait: a small shield with the rank's chevrons in the corner and an experience bar along the bottom (gold at the highest rank).
+- Beside the health bar of a selected unit, or one under the mouse (yours or the enemy's): the rank's insignia, larger when you zoom in (`insignia_size`).
+- In the selection panel, with one unit selected: the rank's insignia and name, the level, a large experience bar with how far the unit is to the next rank in per cent, its kills and every bonus the rank gives now. Units in a group keep a small experience bar on their portrait.
 - In its tooltip: the rank's name ("Rank: Sergeant, level 3 of 10"), how far it is to the next one and the bonuses it has now.
 
 | Level | Rank | Insignia | Experience | Attack | Hit points | Also |
@@ -33,7 +33,7 @@ They have no weapon, so they learn from their abilities. A successful Bribe coun
 
 Every building that shoots ranks up from the damage it deals: Cities, Towers and Forts in all their forms, Lookouts and Observation Posts, the air defence guns, the Red Fort and the Forbidden City. They get the same bonuses as units (no healing: repair them). Their experience is counted against at least 150 resources, so cheap Cities do not shoot up the ranks at once. A captured building starts again from no rank.
 
-#### Promotion effect *(in testing)*
+#### Promotion effect
 
 When a unit or a defensive building reaches a new rank, its insignia pops up over its head in a flash of the tier's colour, spins twice, stops facing you and fades, with a few sparks. You see every promotion you can see on the map (`promotion_effect`). The attack box of the selection panel now shows the rank's bonus too, for example "48+13".
 

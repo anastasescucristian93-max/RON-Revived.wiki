@@ -23,12 +23,20 @@ Open `ron_camera.ini` in the game folder with Notepad. `1` turns a feature on, `
 | `show_hp`, `show_kills`, `show_hotkeys` | qol | Hit point numbers, kill counter, hotkeys on the buttons |
 | `hotkey_font_size`, `hotkey_bold` | qol | Size and weight of the hotkey letters |
 | `hud_scale`, `green_rates` | qol | Size of the numbers on the resource panel, and green income rates |
+| `resource_bars`, `minimap_top_right`, `folded_selection_panel` | ui | The worker bars in the resource panel, the minimap in the top right corner and the full selection panel with the interface folded |
+| `setup_centre`, `setup_font_percent` | qol | Centred text and text size on the larger game setup screen |
 | `notices_top`, `notices_leave_top` | ui | Where the big announcements appear (pixels from the top; 0 = the middle, as in the game) and whether they leave along the top |
 | `range_circles` | qol | Attack range circles for selected buildings |
 | `ai_leader_names` | qol | Leader names for computer players |
 | `reveal_ai_players` | qol | Show computer players' leaders and nations from the start (single player; 0 = "Computer" until met) |
 | `nation_flags`, `nation_grid` | qol | Nation flags on the game setup screen, and the nation picker as flag cards |
 | `no_armageddon`, `no_nukes_option`, `attrition_percent`, `fishing_retry`, `ranks` | gameplay | The game rules above (`attrition_percent=100` is the game's attrition) |
+| `city_repair`, `city_repair_wait` | gameplay | Cities repairing their buildings, and how many seconds a building waits after its last hit |
+| `defense_ramp_whole_line` | gameplay | Towers and forts priced by all the levels you own together (0 = the game's count) |
+| `corpse_time_percent`, `corpse_limit` | gameplay | How long the dead stay (667 = about a minute, 100 = the game's time) and how many the map keeps |
+| `check` | update | The launcher looks for a new version |
+| `tray` | extras | The Extras tray in the launcher |
+| `crash_reports` | debug | The crash report panel |
 | `senator_bribe_hotkey` | qol | The Senator's Bribe on the Spy's Bribe key |
 | `attack_percent_per_level`, `hits_percent_per_level`, `heal_percent_per_second`, `heal_after_seconds` | ranks | The veteran ranks' bonuses |
 | `economy`, `military`, `research`, `expansion`, `wonders`, `reserve` | assistant | The AI assistant settings (also changed from its panel) |

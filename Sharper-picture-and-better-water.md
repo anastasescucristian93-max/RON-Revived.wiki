@@ -33,7 +33,7 @@ The map, units and buildings look clearer and less washed out, and seas, lakes a
 ### The water
 
 - **Livelier:** clearer small waves, sunlight sparkling on them and the sky's light on their sides.
-- **Reflections** *(in testing)*: buildings and units on the far shore show in the water. The game had reflections, but they looked only half a tile away and almost never showed anything. They need the game's high water quality.
+- **Reflections**: buildings and units on the far shore show in the water. The game had reflections, but they looked only half a tile away and almost never showed anything. They need the game's high water quality.
 
 - **Compare it yourself:** in a game, **Ctrl+F10** shows the game's own picture on the left half of the screen and the new one on the right; **Ctrl+F9** turns the new look off and on.
 - Every part can be changed or turned off under `[graphics]` in `ron_camera.ini` (see <Settings>). Sharpening needs the game's Anti-Aliasing on, which is the default.

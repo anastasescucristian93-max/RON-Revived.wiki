@@ -11,7 +11,7 @@
 - [AI assistant](AI-assistant)
 - [City districts](City-districts)
 - [Airdrop](Airdrop)
-- [Field Fortification](Field-Fortification)
+- [Field Fortification and Tank Traps](Field-Fortification-and-Tank-Traps)
 - [Survival mode](Survival-mode)
 - [Romania](Romania)
 - [Languages](Languages)

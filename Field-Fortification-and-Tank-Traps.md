@@ -18,3 +18,21 @@ A defensive position that ranged infantry build themselves and dig into, from ea
 | Looks | Earth bank and stakes (ages 1-3), gabions (4), stone battery (from 5), sandbags (7), HESCO barriers (8) |
 
 The numbers can be changed in `entrench.ini`. The fortification takes the place of the scenario-only Lenin Statue.
+
+### Tank Traps
+
+Steel anti-tank obstacles on a single tile, for the Modern and Information Ages. Citizens build them from the **military** build menu, next to the Lookout.
+
+- Nothing gets through them, your own units neither: an enemy has to destroy them to pass. Lay them in a line to close a gap or a bridge, and leave your army a way out.
+- No weapon. Rifles barely scratch them; tanks, artillery and aircraft break them.
+- They stay yours when the city nearby is captured, like Towers. Computer players do not build them.
+- Each trap gets one of four looks, so a line of them does not look like one picture repeated.
+
+| Tank Traps | Value |
+| --- | --- |
+| Size and price | 1×1 tile, 20 Metal (+5 for each one you own) |
+| Hit points and armor | 1200, armor 8 (as a Redoubt) |
+| Built by | Citizens, about 13 seconds for one |
+| Ages | Modern and Information (7 and 8) |
+
+They take the place of the scenario-only Washington Monument.

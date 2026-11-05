@@ -7,8 +7,8 @@ A new ability for the Airbase, for taking cities faster on large maps: a transpo
 
 - From the Modern Age, an Airbase has an **Airdrop** button. Click it, then click a spot on the map.
 - A helicopter takes off from that Airbase and flies there. It comes down, two squads of Paratroopers (6 soldiers) jump out, then it lifts off and flies back. At its Airbase it lands and disappears.
-- While you aim, two rings in your colour on the ground under the cursor show where the squad will land. *(in testing)*
-- With several Airbases selected, the button shows how many drops you can call right now, and the aiming stays on after each drop: click target after target, each click sends the next ready Airbase. Right-click or Esc stops aiming. *(in testing)*
+- While you aim, two rings in your colour on the ground under the cursor show where the squad will land.
+- With several Airbases selected, the button shows how many drops you can call right now, and the aiming stays on after each drop: click target after target, each click sends the next ready Airbase. Right-click or Esc stops aiming.
 - You cannot select or command the helicopter. Enemy anti-air can shoot it down: then the drop is lost, with no refund. If its Airbase is lost, it flies to your nearest other Airbase.
 - Computer players use it too, but sparingly: only against an enemy city already bombed below half its hit points, with few soldiers around.
 
@@ -21,6 +21,6 @@ A new ability for the Airbase, for taking cities faster on large maps: a transpo
 | Troops | 2 squads of Paratroopers, 3 soldiers each (6 soldiers) |
 | Paratrooper | Elite infantry, per soldier: 230 hit points, attack 30, armor 5, speed 38, range 13; can capture cities |
 
-- The helicopter and the two squads take population like any other units (3 in all). A drop is refused when there is no room for them under your population limit, the same way as when you cannot pay. *(in testing)*
+- The helicopter and the two squads take population like any other units (3 in all). A drop is refused when there is no room for them under your population limit, the same way as when you cannot pay.
 - The button's tooltip always shows the price, also while the Airbase is not ready; a click then gets the game's usual red refusal.
 - The numbers can be changed in `airdrop.ini`. A helicopter still in the air when you save is gone after loading.
