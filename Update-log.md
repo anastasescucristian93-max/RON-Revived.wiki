@@ -3,7 +3,7 @@ Everything added or changed, newest first.
 ### 5 Nov 2026 · Day 15
 
 - **New:** **[Extras tray in the launcher:](Install)** optional content now comes from a tray that slides out of the launcher's left edge, like a CD drive; the pack's zip is down from 255 MB to about 35 MB. The first extra is the nation music.
-- **New:** **[Tank Traps:](Field-Fortification-and-Tank-Traps)** steel obstacles on one tile that nothing gets through, built by Citizens in the Modern and Information Ages; 20 Metal (+5 for each one), 1200 hit points, four looks.
+- **New:** **[Tank Traps:](Field-Fortification-and-Tank-Traps)** steel obstacles on one tile that nothing gets through, built by Citizens in the Modern and Information Ages; 20 Metal (+5 for each one), 1200 hit points.
 - **New:** **[Cities repair their buildings:](Camera-interface-and-rules#game-rules)** a Large or Major City repairs the damaged buildings of its own city by itself, paying like a Citizen, with small pliers and sparks over the building; a Repair button on the city panel turns it off and on.
 - **New:** **[Crash reports:](Install)** after a crash, a panel sends a report to the RON Revived Discord, if you want, so the cause can be found and fixed.
 - **Change:** **[Larger game setup screen:](Camera-interface-and-rules#interface-helpers)** every row a quarter taller, larger text and flags, lighter grey drop-down boxes, the names centred.

@@ -26,7 +26,7 @@ Steel anti-tank obstacles on a single tile, for the Modern and Information Ages.
 - Nothing gets through them, your own units neither: an enemy has to destroy them to pass. Lay them in a line to close a gap or a bridge, and leave your army a way out.
 - No weapon. Rifles barely scratch them; tanks, artillery and aircraft break them.
 - They stay yours when the city nearby is captured, like Towers. Computer players do not build them.
-- Each trap gets one of four looks, so a line of them does not look like one picture repeated.
+- They look like a steel hedgehog wrapped in barbed wire.
 
 | Tank Traps | Value |
 | --- | --- |
