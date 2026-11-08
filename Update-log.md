@@ -1,5 +1,22 @@
 Everything added or changed, newest first.
 
+### 8 Nov 2026 · Day 18
+
+- **New:** **[Jeep scene in the main menu:](New-look)** the background now plays two redrawn scenes in turn, the destroyer in the storm and a World War II jeep bursting out of a shell explosion at night.
+- **New:** **A modern Citizen icon for every people:** in the Industrial, Modern and Information Ages the Citizen icon shows a European, African, East Asian, South Asian, Native North American or Indigenous Latin American worker, by the nation's unit style, instead of the same European worker for everyone.
+- **New:** **[Steel frame round the minimap:](Camera-interface-and-rules#interface-helpers)** with the interface folded, the minimap at the top right sits in a riveted steel frame with a domed bolt at each corner.
+- **New:** **[Larger health bars:](Camera-interface-and-rules#interface-helpers)** every health bar is 75 % larger, the rank insignia and production bar with it (`health_bar_percent`).
+- **New:** **[Arrow keys move the camera at once](Camera-interface-and-rules#camera-and-graphics)**, instead of a moment late and a moment too long.
+- **New:** **The Interceptor has its own icon:** a white interceptor missile climbing into a cloudy sky, instead of the Cruise Missile's picture.
+- **Change:** **[Command buttons stand out when you can click them:](Camera-interface-and-rules#interface-helpers)** lit and raised like the market's Buy / Sell buttons; the ones you cannot give now are darker and sunk in.
+- **Change:** **[Every match starts with the interface folded](Camera-interface-and-rules#interface-helpers)**, and with it folded, things that are not yours (oil, mines, ruins, animals, other players' units) show their panel too.
+- **Change:** **A new nuclear target sign:** a plain yellow radiation sign whose three blades close in on the middle as the nuke flies and meet it the moment it lands, with a dark rim so it reads on sand and snow.
+- **Change:** **[Romania:](Romania)** its cities and Auto Plant keep the communist look in the Information Age too; its Citizens (still called Razes) show the game's modern Citizen icon in the Modern and Information Ages.
+- **Change:** **[Brighter Auto Plant of age 8:](Nation-buildings#for-every-nation)** as bright as the game's own, without the dark shadow at its lower left, sitting on its foundation.
+- **Fix:** **[Computer players build Bunkers, not plain Towers,](Camera-interface-and-rules#game-rules)** in an All Technologies game.
+- **Fix:** **Unfolded interface:** after folding and unfolding once, the minimap left an empty hole in the bar; it is back in its frame every time.
+- **Fix:** **No more thin pink lines** between the stone pieces of the interface's top edge.
+
 ### 5 Nov 2026 · Day 15
 
 - **New:** **[Extras tray in the launcher:](Install)** optional content now comes from a tray that slides out of the launcher's left edge, like a CD drive; the pack's zip is down from 255 MB to about 35 MB. The first extra is the nation music.

@@ -42,6 +42,10 @@ On a map where one ground covers most of the view (a desert, for example), zoomi
 
 The camera no longer keeps scrolling in one direction after Alt+Tab.
 
+#### Arrow keys move at once
+
+The arrow keys (and numpad 2/4/6/8) start and stop the camera the moment you press or release them. The game read the keyboard only once per game tick, so the camera started late and kept going for a moment after you let go (`instant_keys`).
+
 #### Smooth fog of war
 
 Soft, round edges instead of the jagged tile grid, with a gradual fade at the edge of what your units see.
@@ -56,7 +60,7 @@ Close up, the edge of vision showed small dark teeth, one per row of the ground'
 
 #### Nuclear blasts you can read
 
-The white flash is full only when the blast is near the middle of your screen and fades with distance, instead of blinding you wherever it is. While a nuke flies, everyone sees the radiation sign over its target, and the scorch and the fires stay three times as long.
+The white flash is full only when the blast is near the middle of your screen and fades with distance, instead of blinding you wherever it is. While a nuke flies, everyone sees the radiation sign over its target, its three blades closing in on the middle until the moment it lands, and the scorch and the fires stay three times as long.
 
 #### No sawtooth on the fog edge
 
@@ -110,15 +114,15 @@ The handle under the rows hides or shows the bars. The market opens to the right
 
 #### Minimap in the top right corner
 
-With the bottom interface folded (its arrow button), the minimap moves to the top right corner of the screen, out of the way of your units. A round button in the corner switches it between small, medium and large; the size is kept for the next games.
+With the bottom interface folded (its arrow button), the minimap moves to the top right corner of the screen, out of the way of your units. A round button in the corner switches it between small, medium and large; the size is kept for the next games. It sits in a riveted steel frame in the interface's style, with a domed bolt at each corner of its diamond.
 
-The game's clocks (Armageddon, wonders, time limit, Survival) and the wonders being built line up under it, whatever its size. Unfolded, the minimap is back in its frame. `minimap_top_right=0` under `[ui]` keeps it at the bottom right.
+The game's clocks (Armageddon, wonders, time limit, Survival) and the wonders being built line up under it, whatever its size. Unfolded, the minimap is back in its frame. `minimap_top_right=0` under `[ui]` keeps it at the bottom right; `minimap_frame=0` takes the steel frame off.
 
 #### Full selection panel with the interface folded
 
-Selecting a unit or a building with the interface folded shows the full panel (name, hit points, attack, armor, range, the production queue) next to the command buttons, instead of the game's one-line strip. Several units or buildings show one picture per kind and how many of it are selected.
+Selecting a unit or a building with the interface folded shows the full panel (name, hit points, attack, armor, range, the production queue) next to the command buttons, instead of the game's one-line strip. Several units or buildings show one picture per kind and how many of it are selected. Things that are not yours (an oil patch, a mine, ruins, an animal, another player's unit) show their panel too. Every match starts with the interface folded; its arrow button at the bottom right unfolds it as in the game.
 
-`folded_selection_panel=0` under `[ui]` brings back the strip.
+`folded_selection_panel=0` under `[ui]` brings back the strip; `start_folded=0` lets the game remember your last choice.
 
 #### Rank, experience and kills in the panel
 
@@ -164,7 +168,9 @@ Every command button with a keyboard shortcut shows its key in the corner, as in
 
 #### Clearer buttons
 
-Locked options (wrong age, missing research) show a small gold padlock. Options you cannot afford right now are drawn darker but stay clickable, so you can queue ahead.
+Command buttons work like the market's Buy / Sell: what you can click right now is lit and raised (a light top-left edge, a shadow bottom-right); what you cannot (not enough resources, no craft points, disabled) is darker and sunk into the panel. Locked options (wrong age, missing research) also show a small gold padlock. Unaffordable buttons stay clickable, so you can queue ahead.
+
+Research keeps its own look (the flask). Under `[qol]`: `button_depth=0` keeps only the darker colour, `poor_button_percent` sets how dark (40).
 
 #### Mixed building selection
 
@@ -177,6 +183,12 @@ Current and maximum hit points under the health bar of the selected unit or buil
 #### A health bar per soldier
 
 A selected or hovered squad shows a small health bar over each soldier, with that soldier's own hit points, so you see who is about to fall. The game showed one bar over the captain only (`squad_health_bars`).
+
+#### Larger health bars
+
+Every health bar (units, buildings, squad soldiers) is 75 % larger, so it reads at a glance at every zoom. The rank insignia and the production bar follow it.
+
+`health_bar_percent` under `[qol]` sets the size; 100 is the game's.
 
 #### Craft points bar
 
@@ -223,6 +235,8 @@ A fishing boat left without a fish (two boats picked the same one, or ships bloc
 #### Towers and forts get dearer with every one
 
 Every Tower, Keep, Stockade or Bunker you own adds 10 Wealth and 25 Metal to the price of the next one, as the game intends. In some games (an Information Age start, for example) the price never rose and the computer players covered the map with towers. Now all four levels count together, and the same for Forts, Castles, Fortresses and Redoubts (`defense_ramp_whole_line`).
+
+In an "All Technologies" game the computer players (and the Cooperative AI building for you) also laid plain Towers among their Bunkers. They now build the newest level they have, the one your build menu shows, and the older levels are out of date for them as in a normal game (`defense_build_current_level`; in multiplayer every player needs the same setting).
 
 #### No more decoys
 

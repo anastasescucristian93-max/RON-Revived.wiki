@@ -14,12 +14,14 @@ Open `ron_camera.ini` in the game folder with Notepad. `1` turns a feature on, `
 | `pan_smooth_ms` | camera | Length of smooth camera jumps |
 | `zoom_tilt`, `zoom_linear_filter`, `subpixel_sprites` | camera | Gradual tilt, smooth sprite filtering and steady buildings while zooming |
 | `fix_stuck_keys` | camera | Stuck camera fix after Alt+Tab |
+| `instant_keys` | camera | The arrow keys move the camera the moment they are pressed (0 = the game's delay) |
 | `ui_scale` | ui | `auto` follows Windows; `1` = off; `1.25`, `1.5`, `2` = fixed size |
 | `smooth_fog`, `fog_blur`, `soft_edge`, `fog_edge` | fog | Smooth fog of war, its roundness and the width of the fade |
 | `build_grid`, `grid_radius`, `grid_alpha`, `grid_line` | grid | Build grid, its reach in tiles, opacity and line width |
 | `buttons` | qol | The row of new buttons |
 | `auto_trade`, `auto_trade_delay` | qol | Auto-trade and how many seconds a merchant waits |
-| `command_panel` | qol | Mixed building selection, padlocks and darker unaffordable buttons |
+| `command_panel` | qol | Mixed building selection, padlocks and the raised / sunk buttons |
+| `button_depth`, `poor_button_percent` | qol | The raised / sunk button edges, and how dark an unaffordable button is (40 %) |
 | `show_hp`, `show_kills`, `show_hotkeys` | qol | Hit point numbers, kill counter, hotkeys on the buttons |
 | `hotkey_font_size`, `hotkey_bold` | qol | Size and weight of the hotkey letters |
 | `hud_scale`, `green_rates` | qol | Size of the numbers on the resource panel, and green income rates |
