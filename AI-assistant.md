@@ -1,6 +1,6 @@
 The game can play your nation for you, but its computer player spends everything you have. The assistant settings tell it what it may buy and how much it must leave you.
 
-Open the panel with the assistant button (the Senate icon) in the row of new buttons. The switch at the top hands your nation to the computer and takes it back: **FULL CONTROL** ticks every kind below and lets the computer play, **NO CONTROL** gives you your nation back. Untick some kinds while the computer plays and the switch reads **CUSTOM**. What the computer may buy:
+Open the panel with the assistant button (the Senate icon) in the row of new buttons. The switch at the top hands your nation to the computer and takes it back: **FULL CONTROL** ticks every kind below and lets the computer play, **NO CONTROL** unticks them all and gives you your nation back. The boxes are what the computer does: untick some while it plays and the switch reads **CUSTOM**; untick the last one and it is NO CONTROL. With the game's **Cooperative AI** on, the panel shows it as the computer playing, and NO CONTROL turns it off too: the computer stops moving your units and buying for you. Your control groups work while the computer plays, and units you put in one are left to you. What the computer may buy:
 
 - **Economy**: citizens, scholars, caravans, merchants, fishermen; farms, camps, mines, Market, Library, Temple, Senate, Docks.
 - **Military**: armies, Barracks, Stables, Siege Factories, Airbases, towers, forts, Missile Silos.

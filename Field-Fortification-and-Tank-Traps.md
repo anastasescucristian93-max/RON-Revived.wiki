@@ -21,18 +21,18 @@ The numbers can be changed in `entrench.ini`. The fortification takes the place 
 
 ### Tank Traps
 
-Steel anti-tank obstacles on a single tile, for the Modern and Information Ages. Citizens build them from the **military** build menu, next to the Lookout.
+Obstacles on a single tile, in every age. Citizens build them from the **military** build menu, next to the Lookout. Hold **Shift and drag** to lay a whole line of them.
 
 - Nothing gets through them, your own units neither: an enemy has to destroy them to pass. Lay them in a line to close a gap or a bridge, and leave your army a way out.
 - No weapon. Rifles barely scratch them; tanks, artillery and aircraft break them.
 - They stay yours when the city nearby is captured, like Towers. Computer players do not build them.
-- They look like a steel hedgehog wrapped in barbed wire.
+- Their look follows your age: sharpened stakes lashed with rope in the Ancient Age, a beam bristling with iron-tipped spikes in the Classical to Gunpowder Ages, a hedgehog of squared timber with iron straps in the Enlightenment and Industrial Ages, a steel hedgehog wrapped in barbed wire from the Modern Age.
 
 | Tank Traps | Value |
 | --- | --- |
-| Size and price | 1×1 tile, 20 Metal (+5 for each one you own) |
-| Hit points and armor | 1200, armor 8 (as a Redoubt) |
+| Size and price | 1×1 tile, 20 Timber (+5 for each one you own) |
+| Hit points and armor | 240 and armor 2 in the Ancient Age, rising with every age (300, 420, 540, 720, 960) to 1200 and armor 8 from the Modern Age; built ones grow when you age up |
 | Built by | Citizens, about 13 seconds for one |
-| Ages | Modern and Information (7 and 8) |
+| Ages | All |
 
 They take the place of the scenario-only Washington Monument.

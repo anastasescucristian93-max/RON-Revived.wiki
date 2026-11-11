@@ -12,18 +12,18 @@ Units that fight earn experience and rise through 10 ranks. A veteran is worth k
 - In the selection panel, with one unit selected: the rank's insignia and name, the level, a large experience bar with how far the unit is to the next rank in per cent, its kills and every bonus the rank gives now. Units in a group keep a small experience bar on their portrait.
 - In its tooltip: the rank's name ("Rank: Sergeant, level 3 of 10"), how far it is to the next one and the bonuses it has now.
 
-| Level | Rank | Insignia | Experience | Attack | Hit points | Also |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Private First Class | bronze, 1 bar | 0.4 | +4% | +4% |  |
-| 2 | Corporal | bronze, 2 bars | 0.9 | +8% | +8% |  |
-| 3 | Sergeant | bronze, 3 bars | 1.7 | +12% | +12% | +1 line of sight |
-| 4 | Staff Sergeant | silver, 1 bar | 2.6 | +16% | +16% |  |
-| 5 | Master Sergeant | silver, 2 bars | 3.9 | +20% | +20% | attacks 10% faster |
-| 6 | Lieutenant | silver, 3 bars | 5.2 | +24% | +24% | 10% less damage taken |
-| 7 | Captain | gold, 1 bar | 7 | +28% | +28% | +1 range (ranged units) |
-| 8 | Major | gold, 2 bars | 9.1 | +32% | +32% | attacks 20% faster |
-| 9 | Colonel | gold, 3 bars | 11.7 | +36% | +36% | heals 1% a second after 10 seconds out of combat |
-| 10 | Brigadier General | gold, star | 13.9 | +40% | +40% | 20% less damage taken (instead of 10%) |
+| Level | Rank | Insignia | Experience | Damage | Hit points | Attack rate | Also |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | Private First Class | bronze, 1 bar | 0.4 | +2% | +3% | +3% |  |
+| 2 | Corporal | bronze, 2 bars | 0.9 | +4% | +6% | +6% |  |
+| 3 | Sergeant | bronze, 3 bars | 1.7 | +6% | +9% | +9% | +1 line of sight |
+| 4 | Staff Sergeant | silver, 1 bar | 2.6 | +8% | +12% | +12% |  |
+| 5 | Master Sergeant | silver, 2 bars | 3.9 | +10% | +15% | +15% |  |
+| 6 | Lieutenant | silver, 3 bars | 5.2 | +12% | +18% | +18% | 10% less damage taken |
+| 7 | Captain | gold, 1 bar | 7 | +14% | +21% | +21% | +1 range (ranged units) |
+| 8 | Major | gold, 2 bars | 9.1 | +16% | +24% | +24% | heals 1% a second after 10 seconds out of combat |
+| 9 | Colonel | gold, 3 bars | 11.7 | +18% | +27% | +27% |  |
+| 10 | Brigadier General | gold, star | 13.9 | +20% | +30% | +30% | 20% less damage taken (instead of 10%) |
 
 #### Spies and Generals
 

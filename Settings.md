@@ -40,6 +40,10 @@ Open `ron_camera.ini` in the game folder with Notepad. `1` turns a feature on, `
 | `tray` | extras | The Extras tray in the launcher |
 | `crash_reports` | debug | The crash report panel |
 | `senator_bribe_hotkey` | qol | The Senator's Bribe on the Spy's Bribe key |
+| `quicksave_key` | qol | The quicksave key (Ctrl+S); empty turns it off |
+| `big_selection` | qol | Selections and control groups beyond the game's 128 |
+| `farm_snap` | qol | Shift + Farm: the ghost jumps to the next plot of the block |
+| `tank_trap_lines`, `tank_trap_solid_lines` | qol | Shift + drag lays a line of Tank Traps; solid diagonals |
 | `attack_percent_per_level`, `hits_percent_per_level`, `heal_percent_per_second`, `heal_after_seconds` | ranks | The veteran ranks' bonuses |
 | `economy`, `military`, `research`, `expansion`, `wonders`, `reserve` | assistant | The AI assistant settings (also changed from its panel) |
 

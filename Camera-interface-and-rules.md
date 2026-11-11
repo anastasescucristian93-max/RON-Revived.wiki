@@ -162,6 +162,22 @@ While you place a building, the tiles of your territory around the cursor turn g
 
 Select a Tower, Fort, City or any other building that shoots, and its attack range is drawn on the map as a semi-transparent circle in your colour.
 
+#### Lines of Tank Traps
+
+Hold Shift, press, drag and let go: a whole line of Tank Traps, in any direction, diagonals too, with a ghost for every trap while you drag. Keep Shift held and start the next drag at the line's end to turn it. Diagonal lines are solid, so nothing slips between two traps.
+
+#### Farms in a block with Shift
+
+Placing Farms with Shift held, the ghost jumps after each one to the next free plot touching them, filling a square block around the first Farm instead of a strip, so you can click again without moving the mouse. Move the mouse to place it yourself.
+
+#### More than 128 in a selection
+
+Select All, a drag box and the control groups are no longer cut off at the game's 128 (about 80 units with squads). The extra units get the selection circle and every order the selection gets; crafts and Build stay with the units in the panel. A control group keeps all of its units. Single player and campaigns only.
+
+#### Quicksave with Ctrl+S
+
+Ctrl+S saves the game at once, without the Save Game window, as "Quicksave" in the Load Game list (each quicksave replaces the last one). Single player and campaigns only; a Conquer the World battle is saved as a campaign save. The key can be changed in `ron_camera.ini`.
+
 #### Hotkeys on the buttons
 
 Every command button with a keyboard shortcut shows its key in the corner, as in Company of Heroes 3. No more hovering to find out. If you change your keys in the options, the letters follow.
@@ -224,6 +240,10 @@ When the Armageddon clock reaches zero, the game no longer ends with everyone de
 
 A slider in the game setup sets how many nuclear weapons may go off: far left None (nobody can build Nuclear Missiles, ICBMs or Interceptors; Cruise Missiles stay), 1 to 250 for the Armageddon clock, with wider steps to the right, or far right Unlimited, with no clock at all. Right-click it for the game's own rule. In multiplayer only the host can move it.
 
+#### Turn units off
+
+A Units button beside the Nukes slider opens every unit of the game as a picture, in columns, over the whole setup screen: the standard units one upgrade line per column, the unique units one column per nation under its flag. Click a unit to turn it off for the game (its later upgrades go with it), or the X above a column to turn the whole column off; Allow all turns everything back on. Nobody can train or research what is off, the computer players neither. In multiplayer the host chooses for everyone.
+
 #### Stronger attrition
 
 Units in enemy territory without supply lose hit points 1.5 times as often, so armies deep in enemy land wear down faster and Supply Wagons, and raids on them, matter more. Supply Wagons, the supply technologies and nation bonuses reduce it as before.
@@ -284,7 +304,7 @@ Fallen soldiers, wrecks and the marks under them stay on the ground about a minu
 
 #### Survival mode
 
-Hold out for 30 minutes against waves from the fog. It has [its own section](Survival-mode).
+Hold out for 30 minutes to an hour and a half against waves of enemies, win reward cards, with its own button in the Solo menu. It has [its own section](Survival-mode).
 
 #### Airdrop
 
@@ -296,4 +316,4 @@ Ranged infantry build their own cover and dig into it. It has [its own section](
 
 #### Tank Traps
 
-Steel obstacles on one tile that nothing gets through, built by Citizens in the Modern and Information Ages. See [Tank Traps](Field-Fortification-and-Tank-Traps).
+Obstacles on one tile that nothing gets through, built by Citizens in every age: sharpened stakes, spiked beams, timber hedgehogs, then steel. See [Tank Traps](Field-Fortification-and-Tank-Traps).

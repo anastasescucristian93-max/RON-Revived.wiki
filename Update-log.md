@@ -1,7 +1,34 @@
 Everything added or changed, newest first.
 
+### 11 Nov 2026 · Day 21
+
+- **New:** **[Survival: reward cards.](Survival-mode)** When a boss wave's General falls, the game pauses and three cards rise in the middle of the screen; pick one and its bonus lasts all game: hit points, damage, range or attack speed for your buildings, your hero or your army, or resources, mercenaries, a smaller next wave.
+- **New:** **[Survival: ruins.](Survival-mode)** An enemy building you destroy leaves ruins one time in two; explore them with any unit for a small card, a quarter of a boss card.
+- **New:** **[Survival: the enemy expands,](Survival-mode)** a new camp or Tower every 2 minutes next to one it still has, never in your territory.
+- **New:** **[Survival: choose the length](Survival-mode)** (30 minutes, 45, 1 hour or 1 hour 30) and the **goal** (a Wonder, the Information Age or the time). Reaching it brings the **final assault**, three waves in one from every side; destroy it to win.
+- **Change:** **[Survival waves](Survival-mode)** age with the wave number instead of trailing yours, come three times rarer and three times bigger, with less siege; the hero is one squad of six soldiers or two riders, and your computer allies get a hero too.
+- **Fix:** **Big squads** (the hero's six) stand side by side instead of piling up on three spots, and the hero squad's hit points no longer read more than the maximum.
+
+### 10 Nov 2026 · Day 20
+
+- **New:** **[Survival mode, its own button:](Survival-mode)** Survival under Quick Battle in the Solo menu, its own open plain with you in the middle, enemy camps all over the map that send the waves, a hero that ranks to level 30 and grows with every age, a wave bar at the right edge and a large next-wave clock.
+- **New:** **[Tank Traps in every age,](Field-Fortification-and-Tank-Traps)** for Timber: stakes, spiked beams, timber hedgehogs, then steel, stronger with every age.
+- **New:** **[Lines of Tank Traps with Shift + drag,](Camera-interface-and-rules#interface-helpers)** diagonals too, and **Farms in a block with Shift**.
+- **New:** **More than 128 in a selection or a control group** in single player games: Select All, drag boxes and control groups are no longer cut off.
+- **Change:** **[Shorter menu buttons:](New-look)** the main menu is Play, Options, Extras, Exit; Play opens Tutorial, Campaign, Solo and Multiplayer. Buttons say it in a word or two, the menus slide faster and their help line sits under the frame.
+- **Change:** **[Veteran ranks rebalanced:](Veteran-ranks)** +2 % damage, +3 % hit points and +3 % attack rate a level; healing out of combat from level 8.
+- **Fix:** **The AI assistant's NO CONTROL** really stops the computer, the game's Cooperative AI included, and control groups always work while it plays.
+
+### 9 Nov 2026 · Day 19
+
+- **New:** **[Turn units off in the game setup:](Camera-interface-and-rules#game-rules)** a Units button beside the Nukes slider opens every unit in columns (one upgrade line per column, one column of unique units per nation); click a unit, or the X above a column, to turn it off for the game. In multiplayer the host chooses for everyone.
+- **New:** **[Quicksave with Ctrl+S](Camera-interface-and-rules#interface-helpers)** in single player games and campaigns.
+- **Fix:** **[The District Builder](City-districts)** builds the new district himself again instead of standing idle.
+- **Fix:** **[Romania's buildings:](Nation-buildings#romanian-buildings)** crops and units behind them no longer show through their walls, domes and towers.
+
 ### 8 Nov 2026 · Day 18
 
+- **New:** **[The update downloads inside the launcher](Install)**, with a progress bar on the Update button, and no longer downloads the nation music again.
 - **New:** **[Jeep scene in the main menu:](New-look)** the background now plays two redrawn scenes in turn, the destroyer in the storm and a World War II jeep bursting out of a shell explosion at night.
 - **New:** **A modern Citizen icon for every people:** in the Industrial, Modern and Information Ages the Citizen icon shows a European, African, East Asian, South Asian, Native North American or Indigenous Latin American worker, by the nation's unit style, instead of the same European worker for everyone.
 - **New:** **[Steel frame round the minimap:](Camera-interface-and-rules#interface-helpers)** with the interface folded, the minimap at the top right sits in a riveted steel frame with a domed bolt at each corner.

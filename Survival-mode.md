@@ -1,14 +1,18 @@
-A new way to play: hold out for 30 minutes. The whole map is yours; the enemy comes in waves from the fog, one or two ages behind you.
+A new way to play: hold out against waves of enemies until the final assault, and beat it. You start in the middle of an open plain; the enemy's camps are all around you.
 
 ### How to play it
 
-- In the custom game setup, play against one computer player on any map and pick **Survival** under **Script**.
-- The computer player's cities and units are removed at the start. Instead it sends waves of soldiers that appear in the fog just outside your territory.
-- The first wave comes at 2:00, then one every 80 seconds, down to 45 seconds by the end; every wave is bigger than the one before. Infantry, archers, cavalry, and siege from the sixth wave on.
-- The waves are **1 or 2 ages behind you**: 2 on Easiest to Moderate, 1 on Hard to Toughest (the computer player's difficulty). Age up and they come stronger too.
-- **Boss waves** at 5, 10, 15, 20 and 25 minutes: a General with heavy cavalry (tanks later), siege and heavy infantry.
-- The waves take no attrition in your territory. You win when the 30 minutes are up.
+- In the **Solo** menu, click **Survival** (under Quick Battle). Choose your nation, the starting age, **one computer player as your enemy** (its difficulty sets the waves), your **hero** (an infantry squad or two riders), the **goal** (a Wonder, the Information Age or the time) and the **length** under Time Limit: Short (30 minutes), Medium (45), Long (1 hour) or Very long (1 hour 30). Then Start.
+- The map is always the same kind (Map Style reads **Survival plain**): a flat, dry plain without water, with light woods and rocks, and you in the middle.
+- The computer player's cities and units are removed at the start. Instead it has Barracks, Stables and Siege Factories spread evenly over the map, guarded by Towers and a few Forts, never near you, and its waves march out of them. Every 2 minutes it builds a new camp or Tower next to one it still has, never in your territory. Destroy them all and the waves come in from the edges of the map.
+- You have **7 minutes** to set up; then a wave every 4 minutes or so, down to about 2 minutes later on, each bigger than the one before. Their age grows with the wave number, from the Ancient Age to the Industrial or Modern Age by the end. A longer game has more waves.
+- **Boss waves** after every second wave: a General with heavy cavalry (tanks later), siege and heavy infantry.
+- **Reward cards:** when a boss wave's General falls, the game pauses and three cards appear: pick one, its bonus lasts all game (more hit points, damage, range or speed for your buildings, your hero or your army; or resources, mercenaries, a smaller next wave).
+- **Ruins:** an enemy building you destroy leaves ruins one time in two. Explore them with any unit for a small card, a quarter of a boss card.
+- Reach your goal, or wait for the time to run out, and the **final assault** comes: three waves in one, from every side. Destroy it and you win.
+
+**Wave bar** at the right edge of the screen: a circle for every wave, grey once it has come, the next one lit, the boss waves red with a skull.
 
 **Clocks** at the top right show the time left to survive and the time to the next wave: yellow before a boss wave, red in the last 10 seconds.
 
-**No-build zone:** a tenth of the map, on the side away from your start, where nobody can build, so the waves always have room to gather. Flags mark its edge.
+**No-build band:** a tenth of the map along the four edges, where nobody can build, so the waves always have room to come in. Flags mark its edge.
