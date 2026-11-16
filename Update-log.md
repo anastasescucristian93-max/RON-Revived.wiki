@@ -1,11 +1,20 @@
 Everything added or changed, newest first.
 
+### 16 Nov 2026 · Day 26
+
+- **New:** **[CBP in the Extras tray:](Install)** a row for the Community Balance Patch, a separate mod on the Steam Workshop. Its button opens CBP's Workshop page in Steam, and the row shows whether you have it and whether it is turned on in the game's Mods menu. Nothing of CBP is in the pack.
+- **Fix:** **[The nation music now plays:](Install)** its tracks were in a compressed format the game skipped without a word; they are now in the game's own format (the Nation music extra grows to about 520 MB). It also plays when the game is in another language than English.
+- **Change:** **[Turn units off, one at a time:](Camera-interface-and-rules)** a click turns off only that unit. Its line skips it: you keep the unit before it and upgrade straight to the one after it when its Age comes.
+- **Change:** **[The jeep scene of the main menu](New-look)** is painted anew: the Willys and its driver race out of fire, smoke and flying earth in a rainy night.
+- **Change:** **[The Extras tray](Install)** hangs from the launcher's top left corner.
+- **Fix:** **Five empty buttons** at the bottom left of the Skirmish setup are gone (they belong to the Survival setup).
+
 ### 11 Nov 2026 · Day 21
 
 - **New:** **[Survival: reward cards.](Survival-mode)** When a boss wave's General falls, the game pauses and three cards rise in the middle of the screen; pick one and its bonus lasts all game: hit points, damage, range or attack speed for your buildings, your hero or your army, or resources, mercenaries, a smaller next wave.
 - **New:** **[Survival: ruins.](Survival-mode)** An enemy building you destroy leaves ruins one time in two; explore them with any unit for a small card, a quarter of a boss card.
 - **New:** **[Survival: the enemy expands,](Survival-mode)** a new camp or Tower every 2 minutes next to one it still has, never in your territory.
-- **New:** **[Survival: choose the length](Survival-mode)** (30 minutes, 45, 1 hour or 1 hour 30) and the **goal** (a Wonder, the Information Age or the time). Reaching it brings the **final assault**, three waves in one from every side; destroy it to win.
+- **New:** **[Survival: choose the length](Survival-mode)** (30 minutes, 45, 1 hour or 1 hour 30). At the end comes the **final assault**, three waves in one from every side; destroy it to win.
 - **Change:** **[Survival waves](Survival-mode)** age with the wave number instead of trailing yours, come three times rarer and three times bigger, with less siege; the hero is one squad of six soldiers or two riders, and your computer allies get a hero too.
 - **Fix:** **Big squads** (the hero's six) stand side by side instead of piling up on three spots, and the hero squad's hit points no longer read more than the maximum.
 

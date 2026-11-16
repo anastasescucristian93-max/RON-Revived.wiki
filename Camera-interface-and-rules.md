@@ -242,7 +242,7 @@ A slider in the game setup sets how many nuclear weapons may go off: far left No
 
 #### Turn units off
 
-A Units button beside the Nukes slider opens every unit of the game as a picture, in columns, over the whole setup screen: the standard units one upgrade line per column, the unique units one column per nation under its flag. Click a unit to turn it off for the game (its later upgrades go with it), or the X above a column to turn the whole column off; Allow all turns everything back on. Nobody can train or research what is off, the computer players neither. In multiplayer the host chooses for everyone.
+A Units button beside the Nukes slider opens every unit of the game as a picture, in columns, over the whole setup screen: the standard units one upgrade line per column, the unique units one column per nation under its flag. Click a unit to turn only that one off for the game (its line skips it: you upgrade from the unit before it straight to the one after it), or the X above a column to turn the whole column off; Allow all turns everything back on. Nobody can train or research what is off, the computer players neither. In multiplayer the host chooses for everyone.
 
 #### Stronger attrition
 
