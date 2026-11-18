@@ -1,5 +1,9 @@
 Everything added or changed, newest first.
 
+### 18 Nov 2026 · Day 28
+
+- **New:** **[Space scene in the main menu:](New-look)** a space station high above the night side of the Earth, an astronaut on a spacewalk beside it, city lights below and a missile climbing from the ground. The menu now plays the destroyer, the space scene and the jeep in turn.
+
 ### 16 Nov 2026 · Day 26
 
 - **New:** **[CBP in the Extras tray:](Install)** a row for the Community Balance Patch, a separate mod on the Steam Workshop. Its button opens CBP's Workshop page in Steam, and the row shows whether you have it and whether it is turned on in the game's Mods menu. Nothing of CBP is in the pack.
