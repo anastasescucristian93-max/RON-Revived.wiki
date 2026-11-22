@@ -1,5 +1,17 @@
 Everything added or changed, newest first.
 
+### 22 Nov 2026 · Day 32
+
+- **New:** **The game window is called "Rise of Nations: Revived"** in the taskbar, Alt+Tab, Task Manager and window capture (OBS, Game Bar). `window_title` under `[ui]` in `ron_camera.ini` sets another name; empty keeps the game's own.
+- **Change:** **End-game statistics:** on the Military tab the star for Units, Buildings and Cities Lost goes to the fewest losses, not the most. When every player has the same number, no one gets the star, as in the other columns; the same tie rule holds on the Ages tab. `fewest_losses_star=0` under `[ui]` turns it off.
+- **Fix:** **The mod did not load with Windows compatibility settings on the game** (such as "Disable fullscreen optimizations"): Windows loaded its own `winmm.dll`. `install.bat` now turns those settings off and says so.
+- **New:** **`check.bat`** in the zip: it changes nothing, checks everything that decides whether the mod loads and saves a report on your Desktop to send with a bug report.
+- **Fix:** **Game folders with non-English letters:** the mod did nothing when the folder's path had letters outside the Windows language (Cyrillic, Greek and others). It now finds its files there.
+
+### 19 Nov 2026 · Day 29
+
+- **Change:** **[Main menu scenes cross-fade:](New-look)** the next scene rises over the old one while both keep drifting, instead of a dip to black.
+
 ### 18 Nov 2026 · Day 28
 
 - **New:** **[Space scene in the main menu:](New-look)** a space station high above the night side of the Earth, an astronaut on a spacewalk beside it, city lights below and a missile climbing from the ground. The menu now plays the destroyer, the space scene and the jeep in turn.
